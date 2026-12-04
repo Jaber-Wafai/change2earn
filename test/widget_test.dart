@@ -7,7 +7,7 @@ void main() {
   testWidgets('home shows the brand', (tester) async {
     await tester.pumpWidget(const ChangeRoot());
     await tester.pump();
-    expect(find.text('CHANGE 2 EARN'), findsWidgets);
+    expect(find.text('Change 2 Earn'), findsWidgets);
     expect(find.text('نحوّل الاستراتيجية إلى نمو ملموس'), findsOneWidget);
   });
 
